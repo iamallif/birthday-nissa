@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Nissa ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/icons/heart.png" type="image/png">
+</head>
+<body>
+    <!-- OPENING SCREEN -->
+    <div id="opening-screen" class="opening-screen">
+        <div class="stars"></div>
+        <div class="hearts-container"></div>
+        <div class="opening-content">
+            <h1 class="opening-title">Happy Birthday</h1>
+            <h2 class="opening-name">Nissa ❤️</h2>
+            <button id="start-button" class="start-button">Klik untuk Membuka</button>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div id="main-content" class="main-content hidden">
+        <!-- NAV -->
+        <nav class="navbar">
+            <div class="nav-brand">Untuk Nissa</div>
+            <div class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#gallery">Galeri</a>
+                <a href="#letter">Surat</a>
+                <a href="#countdown">Countdown</a>
+                <a href="#reasons">Alasan</a>
+                <a href="#timeline">Timeline</a>
+                <a href="#quotes">Quotes</a>
+            </div>
+        </nav>
+
+        <!-- HERO -->
+        <section id="hero" class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Happy Birthday My Love ❤️</h1>
+                <h2 class="hero-name">Nissa</h2>
+                <div class="typing-container">
+                    <p id="typing-text" class="typing-text"></p>
+                </div>
+                <div class="scroll-hint">↓ Gulir ke bawah ↓</div>
+            </div>
+            <div class="floating-hearts"></div>
+        </section>
+
+        <!-- GALLERY -->
+        <section id="gallery" class="section gallery-section">
+            <h2 class="section-title">Kenangan Kita ❤️</h2>
+            <div class="slideshow-container">
+                <div id="slides" class="slides">
+                    <!-- Images loaded via JS -->
+                </div>
+                <button class="prev-btn">❮</button>
+                <button class="next-btn">❯</button>
+                <div class="slide-dots" id="slide-dots"></div>
+            </div>
+        </section>
+
+        <!-- LOVE LETTER -->
+        <section id="letter" class="section letter-section">
+            <h2 class="section-title">Surat Cinta Untukmu</h2>
+            <div class="letter-card">
+                <div class="letter-header">❤️ Kepada Nissa Tercinta ❤️</div>
+                <div class="letter-body" id="letter-body">
+                    <!-- Filled by JS -->
+                </div>
+                <div class="letter-footer">Dengan segala cinta,<br>Alif</div>
+            </div>
+        </section>
+
+        <!-- COUNTDOWN -->
+        <section id="countdown" class="section countdown-section">
+            <h2 class="section-title">Menuju Hari Spesialmu</h2>
+            <div class="countdown-container">
+                <div class="countdown-box">
+                    <span id="days" class="countdown-number">00</span>
+                    <span class="countdown-label">Hari</span>
+                </div>
+                <div class="countdown-box">
+                    <span id="hours" class="countdown-number">00</span>
+                    <span class="countdown-label">Jam</span>
+                </div>
+                <div class="countdown-box">
+                    <span id="minutes" class="countdown-number">00</span>
+                    <span class="countdown-label">Menit</span>
+                </div>
+                <div class="countdown-box">
+                    <span id="seconds" class="countdown-number">00</span>
+                    <span class="countdown-label">Detik</span>
+                </div>
+            </div>
+            <div id="birthday-message" class="birthday-message hidden">
+                Selamat Ulang Tahun Sayang ❤️<br>
+                <span class="small-text">Hari ini adalah milikmu selamanya</span>
+            </div>
+        </section>
+
+        <!-- REASONS -->
+        <section id="reasons" class="section reasons-section">
+            <h2 class="section-title">Alasan Aku Sayang Kamu</h2>
+            <div class="reasons-grid" id="reasons-grid">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- TIMELINE -->
+        <section id="timeline" class="section timeline-section">
+            <h2 class="section-title">Perjalanan Kita</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">Pertama Kenal</div>
+                    <div class="timeline-content">Kita bertemu dan langsung ada chemistry yang luar biasa.</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Mulai Dekat</div>
+                    <div class="timeline-content">Obrolan malam-malam yang bikin candu.</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Jadian</div>
+                    <div class="timeline-content">Kamu jadi milikku, dan aku jadi milikmu sepenuhnya.</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Hari Ini</div>
+                    <div class="timeline-content">Dan setiap hari bersamamu adalah hadiah terindah.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUOTES -->
+        <section id="quotes" class="section quotes-section">
+            <h2 class="section-title">Kata-kata untukmu</h2>
+            <div class="quotes-container">
+                <div id="quote-text" class="quote-text"></div>
+                <div id="quote-author" class="quote-author"></div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>Made with ❤️ by Alif</p>
+            <p>Untuk Nissa — Selamanya</p>
+        </footer>
+    </div>
+
+    <!-- MUSIC CONTROLS -->
+    <div class="music-controls">
+        <button id="music-toggle" class="music-btn">♪</button>
+        <input type="range" id="volume-slider" class="volume-slider" min="0" max="1" step="0.01" value="0.3">
+    </div>
+
+    <!-- CANVAS FOR CONFETTI -->
+    <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
